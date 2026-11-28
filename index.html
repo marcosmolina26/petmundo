@@ -308,49 +308,166 @@ document.getElementById("modalAcesso").addEventListener("click", function(event)
 </div>
 <h3>Fotos da comunidade</h3><div id="mural"><p>Carregando fotos...</p></div>
 </section>
-<section id="adocao" class="card">
+
+<section id="adocao" class="card oculto">
 <h2>🐶 ADOÇÃO E RESGATE</h2>
+
 <div class="resgate-intro">
 <h3>❤️ Juntos podemos salvar vidas!</h3>
 <p>O PETMUNDO quer ser um espaço de união entre pessoas que amam os animais e desejam fazer a diferença.</p>
 <p>Aqui queremos aproximar quem procura um novo companheiro, quem resgata animais e quem pode oferecer ajuda.</p>
 </div>
+
 <h3>Como queremos ajudar?</h3>
+
 <div class="resgate-grid">
-<div class="resgate-card"><div class="resgate-icone">🏡</div><h3>Adoção responsável</h3><p>Divulgação de cães, gatos e outros animais que precisam encontrar uma família.</p><p>Nosso objetivo é aproximar animais disponíveis para adoção de pessoas preparadas para oferecer um lar seguro, carinho e cuidados.</p></div>
-<div class="resgate-card"><div class="resgate-icone">🐕</div><h3>Animais abandonados</h3><p>Um espaço para dar visibilidade a animais encontrados nas ruas ou abandonados.</p><p>A comunidade poderá ajudar compartilhando informações e aproximando protetores de possíveis adotantes.</p></div>
-<div class="resgate-card"><div class="resgate-icone">🔎</div><h3>Animais perdidos</h3><p>Queremos facilitar a divulgação de animais desaparecidos e ajudar tutores a reencontrarem seus companheiros.</p><p>Fotos, características e região onde o animal foi visto poderão ajudar nessa busca.</p></div>
-<div class="resgate-card"><div class="resgate-icone">🆘</div><h3>Animais feridos ou em risco</h3><p>Animais machucados, doentes ou em situação de perigo também precisam de atenção.</p><p>A proposta é aproximar pessoas dispostas a ajudar, protetores independentes e organizações de proteção animal.</p></div>
+<div class="resgate-card">
+<div class="resgate-icone">🏡</div>
+<h3>Adoção responsável</h3>
+<p>Divulgação de cães, gatos e outros animais que precisam encontrar uma família.</p>
+<p>Nosso objetivo é aproximar animais disponíveis para adoção de pessoas preparadas para oferecer um lar seguro, carinho e cuidados.</p>
 </div>
-<div class="resgate-aviso"><strong>⚠️ Atenção em situações urgentes</strong><p>Se encontrar um animal ferido ou em perigo imediato, procure atendimento veterinário ou os serviços de proteção animal da sua região. Não tente realizar procedimentos ou transportar um animal agressivo ou gravemente ferido sem orientação adequada.</p></div>
+
+<div class="resgate-card">
+<div class="resgate-icone">🐕</div>
+<h3>Animais abandonados</h3>
+<p>Um espaço para dar visibilidade a animais encontrados nas ruas ou abandonados.</p>
+<p>A comunidade poderá ajudar compartilhando informações e aproximando protetores de possíveis adotantes.</p>
+</div>
+
+<div class="resgate-card">
+<div class="resgate-icone">🔎</div>
+<h3>Animais perdidos</h3>
+<p>Queremos facilitar a divulgação de animais desaparecidos e ajudar tutores a reencontrarem seus companheiros.</p>
+<p>Fotos, características e região onde o animal foi visto poderão ajudar nessa busca.</p>
+</div>
+
+<div class="resgate-card">
+<div class="resgate-icone">🆘</div>
+<h3>Animais feridos ou em risco</h3>
+<p>Animais machucados, doentes ou em situação de perigo também precisam de atenção.</p>
+<p>A proposta é aproximar pessoas dispostas a ajudar, protetores independentes e organizações de proteção animal.</p>
+</div>
+</div>
+
+<div class="resgate-aviso">
+<strong>⚠️ Atenção em situações urgentes</strong>
+<p>Se encontrar um animal ferido ou em perigo imediato, procure atendimento veterinário ou os serviços de proteção animal da sua região. Não tente realizar procedimentos ou transportar um animal agressivo ou gravemente ferido sem orientação adequada.</p>
+</div>
+
 <h3>Como agir ao encontrar um animal precisando de ajuda?</h3>
-<ol class="resgate-passos"><li>Observe a situação do animal mantendo uma distância segura.</li><li>Registre uma foto, se for seguro fazer isso.</li><li>Anote o bairro ou local onde o animal foi encontrado.</li><li>Procure um protetor independente, abrigo ou serviço de proteção animal da região.</li><li>Compartilhe informações para ajudar a encontrar apoio ou um possível lar.</li></ol>
-<div class="resgate-destaque"><h3>🐾 Uma comunidade que protege vidas</h3><p>Queremos que o PETMUNDO seja mais do que uma rede social. Queremos construir uma rede de solidariedade para que nenhum animal fique invisível.</p><p><strong>Adotar, acolher, resgatar ou compartilhar: toda ajuda pode fazer diferença!</strong></p></div>
+
+<ol class="resgate-passos">
+<li>Observe a situação do animal mantendo uma distância segura.</li>
+<li>Registre uma foto, se for seguro fazer isso.</li>
+<li>Anote o bairro ou local onde o animal foi encontrado.</li>
+<li>Procure um protetor independente, abrigo ou serviço de proteção animal da região.</li>
+<li>Compartilhe informações para ajudar a encontrar apoio ou um possível lar.</li>
+</ol>
+
+<div class="resgate-destaque">
+<h3>🐾 Uma comunidade que protege vidas</h3>
+<p>Queremos que o PETMUNDO seja mais do que uma rede social. Queremos construir uma rede de solidariedade para que nenhum animal fique invisível.</p>
+<p><strong>Adotar, acolher, resgatar ou compartilhar: toda ajuda pode fazer diferença!</strong></p>
+</div>
+
 <div class="resgate-formulario">
 <h2>📝 Publicar um caso</h2>
 <p>Divulgue um animal para adoção, um animal abandonado, perdido ou que precise de ajuda.</p>
-<div id="avisoLoginResgate" class="aviso-privacidade">Para publicar um caso, entre na sua conta PETMUNDO.</div>
+
+<div id="avisoLoginResgate" class="aviso-privacidade">
+Para publicar um caso, entre na sua conta PETMUNDO.
+</div>
+
 <div id="formularioResgate" class="oculto">
 <label for="resgateTipo">O que você deseja divulgar? *</label>
-<select id="resgateTipo"><option value="">Selecione uma opção</option><option value="Adoção">Animal para adoção</option><option value="Abandonado">Animal abandonado</option><option value="Perdido">Animal perdido</option><option value="Ferido ou em risco">Animal ferido ou em risco</option></select>
-<label for="resgateNome">Nome do animal</label><input type="text" id="resgateNome" placeholder="Nome ou identificação do animal">
+<select id="resgateTipo">
+<option value="">Selecione uma opção</option>
+<option value="Adoção">Animal para adoção</option>
+<option value="Abandonado">Animal abandonado</option>
+<option value="Perdido">Animal perdido</option>
+<option value="Ferido ou em risco">Animal ferido ou em risco</option>
+</select>
+
+<label for="resgateNome">Nome do animal</label>
+<input type="text" id="resgateNome" placeholder="Nome ou identificação do animal">
+
 <label for="resgateEspecie">Espécie *</label>
-<select id="resgateEspecie"><option value="">Selecione</option><option>Cachorro</option><option>Gato</option><option>Ave</option><option>Coelho</option><option>Roedor</option><option>Réptil</option><option>Outro</option></select>
-<label for="resgateDescricao">Descrição do caso *</label><textarea id="resgateDescricao" placeholder="Conte o que aconteceu, características do animal e outras informações importantes..."></textarea>
-<div class="duas-colunas"><div><label for="resgateCidade">Cidade *</label><input type="text" id="resgateCidade" placeholder="Cidade"></div><div><label for="resgateBairro">Bairro</label><input type="text" id="resgateBairro" placeholder="Bairro ou região"></div></div>
-<label for="resgateAjuda">Que tipo de ajuda é necessária?</label><textarea id="resgateAjuda" placeholder="Ex.: adoção, lar temporário, alimentação, atendimento veterinário..."></textarea>
-<label for="resgateFoto">Foto do animal</label><input class="campo-arquivo" type="file" id="resgateFoto" accept="image/jpeg,image/png,image/webp,image/gif">
-<label for="resgateContato">Telefone ou contato do responsável</label><input type="text" id="resgateContato" placeholder="Telefone, WhatsApp ou outro contato">
-<label class="campo-check"><input type="checkbox" id="resgateAutorizaContato"><span>Autorizo divulgar publicamente o contato informado nesta publicação.</span></label>
-<div class="aviso-privacidade"><strong>Privacidade:</strong> o contato só será salvo na publicação se você marcar a autorização acima. Como as publicações são públicas, o contato autorizado poderá ser visto por qualquer visitante.</div>
+<select id="resgateEspecie">
+<option value="">Selecione</option>
+<option>Cachorro</option>
+<option>Gato</option>
+<option>Ave</option>
+<option>Coelho</option>
+<option>Roedor</option>
+<option>Réptil</option>
+<option>Outro</option>
+</select>
+
+<label for="resgateDescricao">Descrição do caso *</label>
+<textarea id="resgateDescricao" placeholder="Conte o que aconteceu, características do animal e outras informações importantes..."></textarea>
+
+<div class="duas-colunas">
+<div>
+<label for="resgateCidade">Cidade *</label>
+<input type="text" id="resgateCidade" placeholder="Cidade">
+</div>
+<div>
+<label for="resgateBairro">Bairro</label>
+<input type="text" id="resgateBairro" placeholder="Bairro ou região">
+</div>
+</div>
+
+<label for="resgateAjuda">Que tipo de ajuda é necessária?</label>
+<textarea id="resgateAjuda" placeholder="Ex.: adoção, lar temporário, alimentação, atendimento veterinário..."></textarea>
+
+<label for="resgateFoto">Foto do animal</label>
+<input class="campo-arquivo" type="file" id="resgateFoto" accept="image/jpeg,image/png,image/webp,image/gif">
+
+<label for="resgateContato">Telefone ou contato do responsável</label>
+<input type="text" id="resgateContato" placeholder="Telefone, WhatsApp ou outro contato">
+
+<label class="campo-check">
+<input type="checkbox" id="resgateAutorizaContato">
+<span>Autorizo divulgar publicamente o contato informado nesta publicação.</span>
+</label>
+
+<div class="aviso-privacidade">
+<strong>Privacidade:</strong> o contato só será salvo na publicação se você marcar a autorização acima. Como as publicações são públicas, o contato autorizado poderá ser visto por qualquer visitante.
+</div>
+
 <button id="botaoPublicarResgate" onclick="publicarResgate()">🐾 Publicar caso</button>
 <p id="mensagemResgate" class="mensagem oculto"></p>
 </div>
 </div>
+
 <h2 style="margin-top:25px">🐾 Casos publicados pela comunidade</h2>
 <p>Veja os animais que precisam de adoção, localização ou ajuda.</p>
-<div id="muralResgates"><p>Carregando publicações...</p></div>
+
+<div id="muralResgates">
+<p>Carregando publicações...</p>
+</div>
 </section>
+
+<script>
+/* ABRIR ADOÇÃO E RESGATE AO CLICAR NO MENU OU NA CAPA */
+document.querySelectorAll('a[href="#adocao"]').forEach(function(link){
+    link.addEventListener("click", function(event){
+        event.preventDefault();
+
+        const secao = document.getElementById("adocao");
+
+        if(secao){
+            secao.classList.remove("oculto");
+            secao.scrollIntoView({
+                behavior: "smooth",
+                block: "start"
+            });
+        }
+    });
+});
+</script>
+
 <section id="donativos" class="card">
 <h2>❤️ DONATIVOS</h2>
 <p>Ajude organizações de proteção animal, abrigos, protetores independentes e campanhas verificadas.</p>
